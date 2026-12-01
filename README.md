@@ -3,3 +3,7 @@
 This repository is for our branching and merge conflict activity.
 ## Contact
 Ask us questions through the Issues tab.
+## Learning Goals
+- **Understand GitHub**
+- Learn Machine Learning
+- Coding in HTML
