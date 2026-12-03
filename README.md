@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+We are students from 9-Potassium in Sir Kyle Enorio's Computer Science Class.
 ## Members
 |         Name           |  Role   |Github Username |
 |------------------------|---------|----------------|
