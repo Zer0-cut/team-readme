@@ -1,4 +1,10 @@
 # Team Name
+## Table of Contents 
+- [Members](#members)
+- [Tools](#tools)
+- [Meeting](#meeting)
+- [Contact](#contact)
+- [Learning Goals](#learninggoals)
 ## About
 We are students from 9-Potassium in Sir Kyle Enorio's Computer Science Class.
 Grade 9 in STEM
@@ -17,7 +23,7 @@ Grade 9 in STEM
 |     |  ✓  |     |  ✓  |      |  ✓  |    |
 ## Contact
 Ask us questions through the Issues tab.
-## Learning Goals
+## LearningGoals
 - **Understand GitHub**
 - Learn Machine Learning
 - Coding in HTML
