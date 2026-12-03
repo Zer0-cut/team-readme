@@ -1,5 +1,6 @@
 # CalvinandRexus
 ## Table of Contents 
+- [About](#about)
 - [Members](#members)
 - [Tools](#tools)
 - [Meeting](#meeting)
