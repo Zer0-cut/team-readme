@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+Grade 9 in STEM
 ## Members
 |         Name           |  Role   |Github Username |
 |------------------------|---------|----------------|
