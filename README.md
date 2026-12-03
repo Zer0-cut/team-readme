@@ -11,6 +11,10 @@ Grade 9 in STEM
 - Visual Studio Code
 - GitHub
 - Gmail
+## Meeting 
+|  S  |  M  |  T  |  W  |  T  |  F  |  S  |
+|------|-----|-----|-----|-----|-----|-----|
+|     |  ✓  |     |  ✓  |      |  ✓  |    |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
