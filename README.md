@@ -1,4 +1,4 @@
-# Team Name
+# CalvinandRexus
 ## Table of Contents 
 - [Members](#members)
 - [Tools](#tools)
@@ -23,7 +23,7 @@ Grade 9 in STEM
 |     |  ✓  |     |  ✓  |      |  ✓  |    |
 ## Contact
 Ask us questions through the Issues tab.
-## LearningGoals
+## Learning Goals
 - **Understand GitHub**
 - Learn Machine Learning
 - Coding in HTML
