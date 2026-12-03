@@ -1,5 +1,6 @@
 # Team Name
 ## About
+We are students from 9-Potassium in Sir Kyle Enorio's Computer Science Class.
 Grade 9 in STEM
 ## Members
 |         Name           |  Role   |Github Username |
