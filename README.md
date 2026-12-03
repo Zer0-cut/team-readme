@@ -7,6 +7,10 @@ Grade 9 in STEM
 |------------------------|---------|----------------|
 |Kiel Calvin L. Paquingan|Student A|    Zer0-cut    | 
 |Rexus John B. Premarion |Student B|rjbpremarion-hub|
+## Tools
+- Visual Studio Code
+- GitHub
+- Gmail
 ## Meeting 
 |  S  |  M  |  T  |  W  |  T  |  F  |  S  |
 |------|-----|-----|-----|-----|-----|-----|
